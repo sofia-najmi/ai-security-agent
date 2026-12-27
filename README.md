@@ -24,4 +24,4 @@ The LLM providers (Ollama, Claude) are not tested yet; only the offline mock mod
 
 ---
 
-© 2026 Your Name. All rights reserved.
+© 2026 Mahboubeh Najmi. All rights reserved.
