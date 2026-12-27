@@ -20,3 +20,8 @@ Batch mode, IPv4 only, one time zone assumed, syslog lines without a year use th
 - [ ] n8n approval workflow
 - [ ] pfSense parser
 - [ ] Labelled dataset and false-positive measurement
+
+
+---
+
+© 2026 Your Name. All rights reserved.
