@@ -14,6 +14,7 @@ Python 3.8+, no dependencies.
 
 ## Limitations
 Batch mode, IPv4 only, one time zone assumed, syslog lines without a year use the current year.
+The LLM providers (Ollama, Claude) are not tested yet; only the offline mock mode is.
 
 ## Roadmap
 - [ ] Live log following and de-duplication
